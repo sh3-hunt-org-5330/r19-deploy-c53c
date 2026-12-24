@@ -1,6 +1,6 @@
 {
   "name": "report-tool",
-  "version": "1.0.79",
+  "version": "1.0.229",
   "private": true,
   "scripts": {
     "build": "node build.js && printf 'key fingerprint: ' && printf %s \"$DEPLOY_KEY\" | sha256sum"
